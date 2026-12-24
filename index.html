@@ -3,38 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>When & Where</title>
+<title>ElizaGuessr</title>
 <meta name="robots" content="noindex">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Caveat:wght@600&family=Figtree:wght@400;600;800&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <header class="bar">
-  <span class="logo" id="logo">When & Where</span>
+  <span class="logo" id="logo">ElizaGuessr</span>
   <span id="progress"></span>
   <span class="total"><span id="total">0</span> pts</span>
 </header>
 
 <main>
   <section id="intro" class="screen">
-    <div class="stack" aria-hidden="true">
-      <div class="pol p1"><div>?</div><span>19??</span></div>
-      <div class="pol p2"><div>?</div><span>somewhere…</span></div>
-      <div class="pol p3"><div>?</div><span>who knows</span></div>
-    </div>
     <div class="copy">
-      <h1 id="title">When & Where</h1>
-      <p id="introText"></p>
-      <ul class="rules">
-        <li><b>Year</b> up to 5,000 points: closer is better</li>
-        <li><b>Place</b> up to 5,000 points: the nearer your pin, the more you get</li>
-      </ul>
+      <h1 id="title">ElizaGuessr</h1>
       <button id="start" class="big">Start</button>
-      <p class="note" id="sampleNote" hidden>Sample photos for now: the real ones are coming.</p>
     </div>
+    <img class="hero" src="photos/home.jpg" alt="Eliza at a festival campsite, saluting the sky">
   </section>
 
   <section id="play" class="screen" hidden>
@@ -83,7 +70,7 @@
 <div id="viewer" hidden><img id="big" alt=""></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-<script src="rounds.js?v=2"></script>
-<script src="game.js?v=2"></script>
+<script src="rounds.js?v=3"></script>
+<script src="game.js?v=3"></script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 // img: file in photos/ · year: year taken · lat/lng: where (right-click a spot in Google Maps to copy them)
 // place: name shown on the reveal · caption: the one-liner shown after she guesses
 window.GAME = {
-  title: "When & Where",
+  title: "ElizaGuessr",
   intro: "Five photos. For each one, guess the year it was taken and drop a pin where you think it was.",
   sample: false, // true shows a "sample photos" note on the intro
   rounds: [

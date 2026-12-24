@@ -153,8 +153,6 @@ async function share() {
 // wire up
 document.title = G.title;
 $('logo').textContent = G.title; $('title').textContent = G.title;
-$('introText').textContent = G.intro;
-$('sampleNote').hidden = !G.sample;
 $('start').onclick = () => { st = fresh(); startRound(); };
 $('year').oninput = setYear;
 $('dec').onclick = () => nudge(-1);
