@@ -88,7 +88,8 @@ function reveal() {
   $('submit').hidden = true; $('hint').hidden = true;
   $('next').hidden = false;
   $('next').textContent = st.i + 1 < N ? 'Next photo' : 'See your score';
-  $('cap').textContent = r.caption;
+  $('cap').textContent = r.caption || '';
+  $('cap').hidden = !r.caption;
   $('rYear').textContent = g.yd === 0 ? `${r.year}: spot on!` : `You said ${g.yr}, it was ${r.year} (${g.yd} yr off)`;
   $('rYearPts').textContent = '+' + fmt(g.ys);
   $('rPlace').textContent = `${fmtKm(g.km)} from ${r.place}`;

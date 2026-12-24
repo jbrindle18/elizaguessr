@@ -10,6 +10,7 @@ window.GAME = {
     { img: "photos/photo-2.jpg", year: 2020, lat: 51.3398, lng: -1.9924, place: "31 Fruitfields Close, Devizes", caption: "Heading to a climate strike" },
     { img: "photos/photo-3.jpg", year: 2025, lat: 51.231, lng: -2.3235, place: "Catherine Hill, Frome", caption: "The cobble wobble!" },
     { img: "photos/photo-4.jpg", year: 2025, lat: 42.4057, lng: 19.8152, place: "Valbona Pass, Albania", caption: "Hiking Theth in Albania" },
-    { img: "photos/photo-5.jpg", year: 2024, lat: 52.253, lng: 21.0414, place: "Brzeska Street, Praga, Warsaw", caption: "Visiting Praga in Warsaw, to see some BVMs" }
+    { img: "photos/photo-5.jpg", year: 2024, lat: 52.253, lng: 21.0414, place: "Brzeska Street, Praga, Warsaw", caption: "Visiting Praga in Warsaw, to see some BVMs" },
+    { img: "photos/photo-6.jpg", year: 2018, lat: 35.4967, lng: 23.9554, place: "Dim. Katsifaraki, Galatas, Crete", caption: "" }
   ]
 };
