@@ -2,7 +2,7 @@
 const G = window.GAME, R = G.rounds, N = R.length, MAX = 5000;
 const $ = id => document.getElementById(id);
 const KEY = 'ww-' + N + '-' + R.map(r => r.img).join('|');
-const yMin = Math.min(...R.map(r => r.year)) - 6;
+const yMin = G.minYear ?? Math.min(...R.map(r => r.year)) - 6;
 const yMax = Math.max(new Date().getFullYear(), ...R.map(r => r.year));
 const fmt = n => n.toLocaleString('en-GB');
 

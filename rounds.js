@@ -3,6 +3,7 @@
 // place: name shown on the reveal · caption: the one-liner shown after she guesses
 window.GAME = {
   title: "ElizaGuessr",
+  minYear: 2007, // year slider starts here (the year she was born)
   rounds: [
     { img: "photos/photo-6.jpg", year: 2018, lat: 35.4967, lng: 23.9554, place: "Dim. Katsifaraki, Galatas, Crete", caption: "Exploring Crete" },
     { img: "photos/photo-4.jpg", year: 2025, lat: 42.4057, lng: 19.8152, place: "Valbona Pass, Albania", caption: "Hiking Theth in Albania" },
