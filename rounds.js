@@ -8,7 +8,7 @@ window.GAME = {
   rounds: [
     { img: "photos/photo-1.jpg", year: 2014, lat: 50.957, lng: -2.062, place: "Larmer Tree Gardens", caption: "End of the Road festival" },
     { img: "photos/photo-2.jpg", year: 2020, lat: 51.3398, lng: -1.9924, place: "31 Fruitfields Close, Devizes", caption: "Heading to a climate strike" },
-    { img: "photos/sample-3.svg", year: 2015, lat: 55.9533, lng: -3.1883, place: "Edinburgh", caption: "Sample caption: Fringe week, no sleep." },
+    { img: "photos/photo-3.jpg", year: 2025, lat: 51.231, lng: -2.3235, place: "Catherine Hill, Frome", caption: "The cobble wobble!" },
     { img: "photos/sample-4.svg", year: 2018, lat: 41.3874, lng: 2.1686, place: "Barcelona", caption: "Sample caption: the sunburn trip." },
     { img: "photos/sample-5.svg", year: 2023, lat: 51.5072, lng: -0.1276, place: "London", caption: "Sample caption: the missed last train." }
   ]
