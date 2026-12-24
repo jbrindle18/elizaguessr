@@ -162,6 +162,7 @@ $('submit').onclick = submit;
 $('next').onclick = next;
 $('share').onclick = share;
 $('again').onclick = () => { st = fresh(); save(); $('share').textContent = 'Share my score'; show('intro'); };
+$('logo').onclick = () => { st = fresh(); save(); $('share').textContent = 'Share my score'; show('intro'); };
 $('zoom').onclick = () => { $('viewer').hidden = false; };
 $('viewer').onclick = () => { $('viewer').hidden = true; };
 addEventListener('keydown', e => { if (e.key === 'Escape') $('viewer').hidden = true; });
