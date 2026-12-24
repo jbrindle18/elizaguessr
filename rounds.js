@@ -12,6 +12,7 @@ window.GAME = {
     { img: "photos/photo-4.jpg", year: 2025, lat: 42.4057, lng: 19.8152, place: "Valbona Pass, Albania", caption: "Hiking Theth in Albania" },
     { img: "photos/photo-5.jpg", year: 2024, lat: 52.253, lng: 21.0414, place: "Brzeska Street, Praga, Warsaw", caption: "Visiting Praga in Warsaw, to see some BVMs" },
     { img: "photos/photo-6.jpg", year: 2018, lat: 35.4967, lng: 23.9554, place: "Dim. Katsifaraki, Galatas, Crete", caption: "Exploring Crete" },
-    { img: "photos/photo-7.jpg", year: 2021, lat: 53.6058, lng: -1.571, place: "Yorkshire Sculpture Park", caption: "Torn ligament and a big leg at Yorkshire Sculpture Park" }
+    { img: "photos/photo-7.jpg", year: 2021, lat: 53.6058, lng: -1.571, place: "Yorkshire Sculpture Park", caption: "Torn ligament and a big leg at Yorkshire Sculpture Park" },
+    { img: "photos/photo-8.jpg", year: 2022, lat: 51.5152, lng: -0.1418, place: "Oxford Circus, London", caption: "Londinium" }
   ]
 };
