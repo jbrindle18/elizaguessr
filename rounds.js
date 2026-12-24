@@ -5,8 +5,8 @@ window.GAME = {
   title: "ElizaGuessr",
   minYear: 2007, // year slider starts here (the year she was born)
   rounds: [
-    { img: "photos/photo-6.jpg", year: 2018, lat: 35.4967, lng: 23.9554, place: "Dim. Katsifaraki, Galatas, Crete", caption: "Exploring Crete" },
     { img: "photos/photo-4.jpg", year: 2025, lat: 42.4057, lng: 19.8152, place: "Valbona Pass, Albania", caption: "Hiking Theth in Albania" },
+    { img: "photos/photo-6.jpg", year: 2018, lat: 35.4967, lng: 23.9554, place: "Dim. Katsifaraki, Galatas, Crete", caption: "Exploring Crete" },
     { img: "photos/photo-10.jpg", year: 2025, lat: 41.1456, lng: -8.6026, place: "Av. de Rodrigues de Freitas, Porto", caption: "Are we models?" },
     { img: "photos/photo-5.jpg", year: 2024, lat: 52.253, lng: 21.0414, place: "Brzeska Street, Praga, Warsaw", caption: "Visiting Praga in Warsaw, to see some BVMs" },
     { img: "photos/photo-1.jpg", year: 2014, lat: 50.957, lng: -2.062, place: "Larmer Tree Gardens", caption: "End of the Road festival" },

@@ -55,7 +55,7 @@ function startRound() {
   initMap();
   $('pic').src = r.img; $('big').src = r.img;
   $('pic').alt = `Photo ${st.i + 1}`;
-  $('picLabel').textContent = `Photo ${st.i + 1} · tap to enlarge`;
+  $('picLabel').textContent = ''; $('picLabel').hidden = true;
   const y = $('year'); y.min = yMin; y.max = yMax;
   y.value = Math.round((yMin + yMax) / 2); setYear();
   guess = null; clearLayers();
@@ -84,6 +84,7 @@ function reveal() {
   show('play'); initMap();
   $('pic').src = r.img; $('big').src = r.img;
   $('picLabel').textContent = `${r.place}, ${r.year}`;
+  $('picLabel').hidden = false;
   $('guessbox').hidden = true; $('reveal').hidden = false;
   $('submit').hidden = true; $('hint').hidden = true;
   $('next').hidden = false;
